@@ -1,3 +1,5 @@
+[![A row of nine CD jewel-case spines, left to right: Next.js, React, TypeScript, Sass, Zed, Chimeling, Hexo Theme Cupertino, Hexo, and 原神.](./spines.webp)](https://mrwillcom.com/)
+
 <details>
 <summary>⚡ Recent Activity</summary>
 
