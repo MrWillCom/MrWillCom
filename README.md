@@ -28,6 +28,13 @@
 </details>
 
 <details>
+<summary>🧩 Tokens Stats</summary>
+
+[![Tokens Stats](https://tokens.ci/api/embed/MrWillCom/svg?theme=light&template=graph&today=1&tokens=compact&cost=compact)](https://tokens.ci/u/MrWillCom)
+
+</details>
+
+<details>
 <summary>🕗 WakaTime</summary>
 
 <!--START_SECTION:waka-->
