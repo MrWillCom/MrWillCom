@@ -31,28 +31,28 @@
 <summary>🕗 WakaTime</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C236%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C238%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-262%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-264%20hrs%201%20min-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                681 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
-🌆 Daytime                1583 commits        ████████░░░░░░░░░░░░░░░░░   32.17 % 
-🌃 Evening                2296 commits        ████████████░░░░░░░░░░░░░   46.67 % 
-🌙 Night                  360 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+🌞 Morning                684 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
+🌆 Daytime                1587 commits        ████████░░░░░░░░░░░░░░░░░   32.19 % 
+🌃 Evening                2299 commits        ████████████░░░░░░░░░░░░░   46.63 % 
+🌙 Night                  360 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   699 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-Tuesday                  657 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
-Wednesday                763 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
-Thursday                 496 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
-Friday                   772 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Saturday                 721 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
-Sunday                   812 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
+Monday                   699 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.18 % 
+Tuesday                  662 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Wednesday                765 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
+Thursday                 496 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+Friday                   775 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Saturday                 721 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
+Sunday                   812 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
 ```
 
 
@@ -62,32 +62,32 @@ Sunday                   812 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-SCSS                     2 hrs 49 mins       ████████████░░░░░░░░░░░░░   46.80 % 
-TypeScript               2 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   40.08 % 
-WebGPU Shading Language  16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
-Other                    10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
-TSConfig                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+TypeScript               3 hrs 17 mins       ███████████░░░░░░░░░░░░░░   42.69 % 
+SCSS                     3 hrs 5 mins        ██████████░░░░░░░░░░░░░░░   40.12 % 
+MDX                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+WebGPU Shading Language  16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+Other                    10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
 
 🔥 Editors: 
-Zed                      5 hrs 39 mins       ███████████████████████░░   93.79 % 
-Cursor                   22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
+Zed                      7 hrs 20 mins       ████████████████████████░   95.14 % 
+Cursor                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
 
 💻 Operating System: 
-Mac                      6 hrs 2 mins        █████████████████████████   100.00 % 
+Mac                      7 hrs 42 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 18 mins (87.88%)
+⏱ AI Coding Time: 6 hrs 3 mins (78.53%)
 
-✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 52 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 0 AI Prompts
+🧠 11 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -109,7 +109,7 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 09:29:22 UTC
+ Last Updated on 09/12/2026 09:06:55 UTC
 <!--END_SECTION:waka-->
 
 </details>
