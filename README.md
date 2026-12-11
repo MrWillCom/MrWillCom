@@ -38,17 +38,17 @@
 <summary>🕗 WakaTime</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C238%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C239%20hrs%2033%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-264%20hrs%201%20min-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-265%20hrs%2018%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                684 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
-🌆 Daytime                1590 commits        ████████░░░░░░░░░░░░░░░░░   32.22 % 
-🌃 Evening                2301 commits        ████████████░░░░░░░░░░░░░   46.63 % 
-🌙 Night                  360 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.29 % 
+🌞 Morning                683 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+🌆 Daytime                1590 commits        ████████░░░░░░░░░░░░░░░░░   32.21 % 
+🌃 Evening                2303 commits        ████████████░░░░░░░░░░░░░   46.65 % 
+🌙 Night                  361 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
@@ -56,9 +56,9 @@
 Monday                   699 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
 Tuesday                  662 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
 Wednesday                767 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-Thursday                 499 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
+Thursday                 501 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
 Friday                   775 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-Saturday                 721 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+Saturday                 721 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
 Sunday                   812 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
 ```
 
@@ -69,32 +69,32 @@ Sunday                   812 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-SCSS                     2 hrs 54 mins       ███████████░░░░░░░░░░░░░░   42.06 % 
-TypeScript               2 hrs 50 mins       ██████████░░░░░░░░░░░░░░░   41.25 % 
-MDX                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-WebGPU Shading Language  16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
-Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+TypeScript               4 hrs 48 mins       █████████████░░░░░░░░░░░░   52.85 % 
+SCSS                     2 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   32.09 % 
+WebGPU Shading Language  41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+MDX                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+Markdown                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
 
 🔥 Editors: 
-Zed                      6 hrs 31 mins       ████████████████████████░   94.57 % 
-Cursor                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+Zed                      8 hrs 43 mins       ████████████████████████░   95.88 % 
+Cursor                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
 
 💻 Operating System: 
-Mac                      6 hrs 54 mins       █████████████████████████   100.00 % 
+Mac                      9 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 14 mins (76.02%)
+⏱ AI Coding Time: 7 hrs 44 mins (84.94%)
 
-✍️ 0 lines written by AI, 52 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 51 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 0 AI Prompts
+🧠 10 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -106,17 +106,17 @@ Mac                      6 hrs 54 mins       ███████████�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               30 repos            █████████░░░░░░░░░░░░░░░░   37.97 % 
-CSS                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
+TypeScript               30 repos            █████████░░░░░░░░░░░░░░░░   37.50 % 
+CSS                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
 ```
 
 
 
 
- Last Updated on 10/12/2026 12:36:08 UTC
+ Last Updated on 11/12/2026 13:16:45 UTC
 <!--END_SECTION:waka-->
 
 </details>
