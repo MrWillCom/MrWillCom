@@ -45,21 +45,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                687 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
-🌆 Daytime                1604 commits        ████████░░░░░░░░░░░░░░░░░   32.26 % 
-🌃 Evening                2319 commits        ████████████░░░░░░░░░░░░░   46.64 % 
-🌙 Night                  362 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
+🌞 Morning                692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
+🌆 Daytime                1604 commits        ████████░░░░░░░░░░░░░░░░░   32.23 % 
+🌃 Evening                2319 commits        ████████████░░░░░░░░░░░░░   46.59 % 
+🌙 Night                  362 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   705 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.18 % 
-Tuesday                  662 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-Wednesday                770 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-Thursday                 508 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-Friday                   781 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
-Saturday                 733 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Sunday                   813 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
+Monday                   705 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
+Tuesday                  662 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Wednesday                770 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
+Thursday                 508 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+Friday                   786 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Saturday                 733 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Sunday                   813 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
 ```
 
 
@@ -69,24 +69,24 @@ Sunday                   813 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               4 hrs 8 mins        █████████████░░░░░░░░░░░░   52.91 % 
-SCSS                     2 hrs 35 mins       ████████░░░░░░░░░░░░░░░░░   33.01 % 
-WebGPU Shading Language  25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-MDX                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
-Markdown                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+TypeScript               3 hrs 39 mins       ██████████████░░░░░░░░░░░   54.37 % 
+SCSS                     2 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   35.46 % 
+MDX                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
+Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+MySQL                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
 
 🔥 Editors: 
-Zed                      7 hrs 27 mins       ████████████████████████░   95.21 % 
-Cursor                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+Zed                      6 hrs 21 mins       ████████████████████████░   94.44 % 
+Cursor                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 
 💻 Operating System: 
-Mac                      7 hrs 49 mins       █████████████████████████   100.00 % 
+Mac                      6 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 27 mins (82.53%)
+⏱ AI Coding Time: 5 hrs 22 mins (79.68%)
 
 ✍️ 0 lines written by AI, 51 lines written by hand (0.0% AI-written)
 
@@ -94,7 +94,7 @@ Mac                      7 hrs 49 mins       ███████████�
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 0 AI Prompts
+🧠 8 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -116,7 +116,7 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 11:15:52 UTC
+ Last Updated on 14/12/2026 12:03:12 UTC
 <!--END_SECTION:waka-->
 
 </details>
