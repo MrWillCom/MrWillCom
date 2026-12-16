@@ -45,21 +45,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                686 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-🌆 Daytime                1590 commits        ████████░░░░░░░░░░░░░░░░░   32.16 % 
-🌃 Evening                2307 commits        ████████████░░░░░░░░░░░░░   46.66 % 
+🌞 Morning                690 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
+🌆 Daytime                1590 commits        ████████░░░░░░░░░░░░░░░░░   32.13 % 
+🌃 Evening                2307 commits        ████████████░░░░░░░░░░░░░   46.62 % 
 🌙 Night                  361 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   699 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Tuesday                  663 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-Wednesday                767 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Monday                   699 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
+Tuesday                  663 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
+Wednesday                767 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
 Thursday                 501 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
-Friday                   778 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
-Saturday                 724 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
-Sunday                   812 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
+Friday                   782 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
+Saturday                 724 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Sunday                   812 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
 ```
 
 
@@ -69,37 +69,34 @@ Sunday                   812 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               2 hrs 49 mins       ███████████████████░░░░░░   76.46 % 
-MDX                      20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
-SCSS                     20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
-Markdown                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
-JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
+TypeScript               1 hr 34 mins        ████████████████████████░   95.79 % 
+SCSS                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.21 % 
 
 🔥 Editors: 
-Zed                      3 hrs 41 mins       █████████████████████████   100.00 % 
+Zed                      1 hr 38 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      3 hrs 41 mins       █████████████████████████   100.00 % 
+Mac                      1 hr 38 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 40 mins (72.57%)
+⏱ AI Coding Time: 1 hr 33 mins (94.6%)
 
-✍️ 0 lines written by AI, 51 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 0 AI Prompts
+🧠 4 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
 📝 Concise Prompter — average 0 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -115,7 +112,7 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 18:01:45 UTC
+ Last Updated on 16/12/2026 10:53:18 UTC
 <!--END_SECTION:waka-->
 
 </details>
