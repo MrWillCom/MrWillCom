@@ -6,8 +6,8 @@
 <summary>⚡ Recent Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#130](https://github.com/missuo/tokens/pull/130) in [missuo/tokens](https://github.com/missuo/tokens)
-2. 💪 Opened PR [#130](https://github.com/missuo/tokens/pull/130) in [missuo/tokens](https://github.com/missuo/tokens)
+1. 💪 Opened PR [#192](https://github.com/missuo/tokens/pull/192) in [missuo/tokens](https://github.com/missuo/tokens)
+2. 🎉 Merged PR [#130](https://github.com/missuo/tokens/pull/130) in [missuo/tokens](https://github.com/missuo/tokens)
 3. 🗣 Commented on [#98](https://github.com/MrWillCom/hexo-theme-cupertino/issues/98#issuecomment-6897046846) in [MrWillCom/hexo-theme-cupertino](https://github.com/MrWillCom/hexo-theme-cupertino)
 4. 🔒 Closed issue [#98](https://github.com/MrWillCom/hexo-theme-cupertino/issues/98) in [MrWillCom/hexo-theme-cupertino](https://github.com/MrWillCom/hexo-theme-cupertino)
 <!--END_SECTION:activity-->
