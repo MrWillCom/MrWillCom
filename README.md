@@ -45,21 +45,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                705 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
-🌆 Daytime                1634 commits        ████████░░░░░░░░░░░░░░░░░   32.08 % 
-🌃 Evening                2370 commits        ████████████░░░░░░░░░░░░░   46.53 % 
-🌙 Night                  385 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
+🌞 Morning                711 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+🌆 Daytime                1638 commits        ████████░░░░░░░░░░░░░░░░░   32.05 % 
+🌃 Evening                2376 commits        ████████████░░░░░░░░░░░░░   46.50 % 
+🌙 Night                  385 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   716 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
-Tuesday                  668 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
-Wednesday                782 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
-Thursday                 522 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-Friday                   800 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-Saturday                 761 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-Sunday                   845 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
+Monday                   726 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+Tuesday                  668 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Wednesday                782 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
+Thursday                 522 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+Friday                   806 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+Saturday                 761 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+Sunday                   845 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
 ```
 
 
@@ -69,39 +69,38 @@ Sunday                   845 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-SCSS                     3 hrs 26 mins       ████████████░░░░░░░░░░░░░   47.98 % 
-TypeScript               3 hrs 14 mins       ███████████░░░░░░░░░░░░░░   45.21 % 
-MDX                      14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
-Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
-Python                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+TypeScript               2 hrs 25 mins       ████████████░░░░░░░░░░░░░   46.22 % 
+SCSS                     2 hrs 19 mins       ███████████░░░░░░░░░░░░░░   44.47 % 
+MDX                      14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
+Python                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 
 🔥 Editors: 
-Zed                      5 hrs 29 mins       ███████████████████░░░░░░   76.51 % 
-Cursor                   1 hr 41 mins        ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
+Zed                      5 hrs 14 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      7 hrs 10 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 24 mins (89.3%)
+⏱ AI Coding Time: 4 hrs 28 mins (85.34%)
 
 ✍️ 130 lines written by AI, 8 lines written by hand (94.2% AI-written)
 
-🔤 1,275,729 Input Tokens, 189,328 Output Tokens
+🔤 1,207,210 Input Tokens, 157,102 Output Tokens
 
-💵 $41.71 Estimated AI Cost This Week
+💵 $35.42 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 101 AI Prompts
+🧠 10 AI Sessions, 101 AI Prompts
 
 GPT                      193 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 94.2% of written lines came from AI
 📄 Detailed Prompter — average 668 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+🔁 Iterative Prompter — average 10 prompts per session
 🚀 High AI Trust — 5.85% of changed lines were hand-edited
 ```
 
@@ -118,7 +117,7 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 03:40:05 UTC
+ Last Updated on 22/12/2026 05:13:59 UTC
 <!--END_SECTION:waka-->
 
 </details>
