@@ -38,28 +38,28 @@
 <summary>🕗 WakaTime</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C245%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C245%20hrs%2023%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-269%20hrs%203%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                708 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-🌆 Daytime                1654 commits        ████████░░░░░░░░░░░░░░░░░   32.22 % 
-🌃 Evening                2384 commits        ████████████░░░░░░░░░░░░░   46.44 % 
-🌙 Night                  387 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+🌞 Morning                710 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+🌆 Daytime                1656 commits        ████████░░░░░░░░░░░░░░░░░   32.18 % 
+🌃 Evening                2393 commits        ████████████░░░░░░░░░░░░░   46.50 % 
+🌙 Night                  387 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   726 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Tuesday                  680 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-Wednesday                792 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
-Thursday                 522 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
-Friday                   803 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
-Saturday                 761 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-Sunday                   849 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
+Monday                   726 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Tuesday                  680 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+Wednesday                792 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
+Thursday                 533 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+Friday                   805 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
+Saturday                 761 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Sunday                   849 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
 ```
 
 
@@ -69,23 +69,23 @@ Sunday                   849 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-SCSS                     3 hrs               █████████████░░░░░░░░░░░░   53.58 % 
-TypeScript               1 hr 54 mins        ████████░░░░░░░░░░░░░░░░░   33.92 % 
-Python                   16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
-Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-MDX                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+SCSS                     3 hrs               █████████████░░░░░░░░░░░░   51.74 % 
+TypeScript               1 hr 54 mins        ████████░░░░░░░░░░░░░░░░░   32.75 % 
+Markdown                 21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+Python                   16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+MDX                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 
 🔥 Editors: 
-Zed                      5 hrs 37 mins       █████████████████████████   100.00 % 
+Zed                      5 hrs 49 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      5 hrs 37 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 44 mins (66.62%)
+⏱ AI Coding Time: 3 hrs 44 mins (64.33%)
 
 ✍️ 128 lines written by AI, 365 lines written by hand (25.96% AI-written)
 
@@ -107,17 +107,17 @@ GPT                      189 lines           ███████████�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               30 repos            █████████░░░░░░░░░░░░░░░░   37.50 % 
-CSS                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+TypeScript               31 repos            ██████████░░░░░░░░░░░░░░░   38.27 % 
+CSS                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
+Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 ```
 
 
 
 
- Last Updated on 24/12/2026 04:37:44 UTC
+ Last Updated on 25/12/2026 04:16:55 UTC
 <!--END_SECTION:waka-->
 
 </details>
